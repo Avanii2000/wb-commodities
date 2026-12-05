@@ -1,4 +1,4 @@
-# World Bank monthly prices (checked 2026-12-04)
+# World Bank monthly prices (checked 2026-12-05)
 
 **Sugar, World ($/kg)**: 2026M09: 0.41, 2026M10: 0.43, 2026M11: 0.39
 
