@@ -1,11 +1,11 @@
 mode: all
-loaded; last update on page: 10 Dec 2026; title: {'category': 'Beef', 'sector': 'BOV', 'product': 'Cows', 'unit': '€/100 kg carcass weight'}
+loaded; last update on page: 11 Dec 2026; title: {'category': 'Beef', 'sector': 'BOV', 'product': 'Cows', 'unit': '€/100 kg carcass weight'}
 options read from the <select> element: 84
 dropdown options collected: 84 (probe/dashboard/options.txt)
 Cows: complete
-Apples Boskoop: gaps (months not consecutive (2025/09 ... 2026/10))
+Apples Boskoop: gaps (months not consecutive (2025/10 ... 2026/11))
 Apples Braeburn: complete
-Apples Cox: gaps (months not consecutive (2023/12 ... 2026/10))
+Apples Cox: gaps (months not consecutive (2024/09 ... 2026/11))
 Apples Elstar: complete
 Apples Fuji: complete
 Apples Gala: complete
@@ -17,7 +17,7 @@ Apples Red: complete
 Apples Shampion: complete
 Apricots: gaps (months not consecutive (2025/05 ... 2026/09))
 Asparagus: gaps (months not consecutive (2021/05 ... 2024/05))
-Avocados: gaps (months not consecutive (2025/01 ... 2026/04))
+Avocados: gaps (months not consecutive (2025/02 ... 2026/11))
 Beans: complete
 Bread Rye: complete
 Bread Wheat: complete
@@ -29,10 +29,10 @@ Cauliflowers: complete
 Cheddar: complete
 Cherries: gaps (months not consecutive (2024/06 ... 2026/08))
 Chicken: complete
-Clementines: gaps (months not consecutive (2024/10 ... 2026/10))
+Clementines: gaps (months not consecutive (2024/11 ... 2026/11))
 Courgettes: complete
 Cucumbers: complete
-Durum Wheat: gaps (no EU value for 2026/09, 2026/10)
+Durum Wheat: gaps (no EU value for 2026/09, 2026/10, 2026/11)
 Edam: complete
 Eggplants: gaps (months not consecutive (2023/06 ... 2024/11))
 Eggs: complete
@@ -47,7 +47,7 @@ Garlic: complete
 Gouda: complete
 Grapes: gaps (months not consecutive (2020/09 ... 2023/10))
 Heifers: complete
-Kiwis: gaps (months not consecutive (2025/06 ... 2026/09))
+Kiwis: gaps (months not consecutive (2025/07 ... 2026/11))
 Lamb Heavy: gaps (no EU value for 2026/04, 2026/05)
 Lamb Light: gaps (no EU value for 2025/11, 2025/12, 2026/04, 2026/05)
 Lampante Olive Oil: complete
@@ -56,23 +56,23 @@ Lemons: complete
 Lettuces: complete
 Male Bovines: complete
 Malting Barley: complete
-Mandarins: gaps (months not consecutive (2025/06 ... 2026/10))
+Mandarins: gaps (months not consecutive (2025/09 ... 2026/11))
 Melons: gaps (months not consecutive (2021/06 ... 2024/10))
 Milling Oats: complete
 Mushrooms: complete
-Nectarines: gaps (months not consecutive (2025/05 ... 2026/10))
+Nectarines: gaps (months not consecutive (2025/06 ... 2026/11))
 Onions: complete
-Oranges: gaps (months not consecutive (2024/02 ... 2026/10))
-Peaches: gaps (months not consecutive (2025/06 ... 2026/10))
+Oranges: gaps (months not consecutive (2024/10 ... 2026/11))
+Peaches: gaps (months not consecutive (2025/07 ... 2026/11))
 Pears: complete
 Peppers: complete
 Piglets: complete
 Pigmeat Class E: complete
 Pigmeat Class R: complete
 Pigmeat Class S: complete
-Plums: gaps (months not consecutive (2024/09 ... 2026/10))
-Raw Milk: complete
-Satsumas: gaps (months not consecutive (2023/09 ... 2025/12))
+Plums: gaps (months not consecutive (2024/10 ... 2026/11))
+Raw Milk: gaps (no EU value for 2026/11)
+Satsumas: gaps (months not consecutive (2023/10 ... 2026/11))
 SMP: complete
 Steers: complete
 Strawberries: gaps (no EU value for 2026/01)
@@ -86,4 +86,4 @@ White Sugar: complete
 WMP: complete
 Young Bovines: complete
 Young Bulls: complete
-wrote price_raw_eu.json: 70 usable series, 14 unusable
+wrote price_raw_eu.json: 68 usable series, 16 unusable

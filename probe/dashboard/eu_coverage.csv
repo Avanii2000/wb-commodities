@@ -1,85 +1,85 @@
 product,status,periods_seen,latest,unit,sector,category,note
-Cows,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
-Apples Boskoop,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/09 ... 2026/10)
-Apples Braeburn,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Cox,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2023/12 ... 2026/10)
-Apples Elstar,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Fuji,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Gala,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Golden,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Granny,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Idared,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Jonagold,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Red,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Apples Shampion,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
+Cows,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
+Apples Boskoop,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/10 ... 2026/11)
+Apples Braeburn,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Cox,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/09 ... 2026/11)
+Apples Elstar,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Fuji,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Gala,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Golden,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Granny,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Idared,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Jonagold,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Red,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Apples Shampion,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
 Apricots,gaps,52,2026/09,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/05 ... 2026/09)
 Asparagus,gaps,52,2024/05,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2021/05 ... 2024/05)
-Avocados,gaps,52,2026/04,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/01 ... 2026/04)
+Avocados,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/02 ... 2026/11)
 Beans,complete,52,2017/07,€/100 kg net weight,FRL,Fruit and vegetables,
-Bread Rye,complete,52,2026/10,€/t,CER,Cereals,
-Bread Wheat,complete,52,2026/10,€/t,CER,Cereals,
-Butter,complete,52,2026/10,€/100 kg,LAI,Dairy,
+Bread Rye,complete,52,2026/11,€/t,CER,Cereals,
+Bread Wheat,complete,52,2026/11,€/t,CER,Cereals,
+Butter,complete,52,2026/11,€/100 kg,LAI,Dairy,
 Butter Oil,gaps,52,2017/07,€/100 kg,LAI,Dairy,"no EU value for 2016/07, 2016/08, 2016/09, 2016/10"
-Cabbages,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Carrots,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
+Cabbages,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Carrots,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
 Cauliflowers,complete,52,2025/01,€/100 kg net weight,FRL,Fruit and vegetables,
-Cheddar,complete,52,2026/10,€/100 kg,LAI,Dairy,
+Cheddar,complete,52,2026/11,€/100 kg,LAI,Dairy,
 Cherries,gaps,52,2026/08,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/06 ... 2026/08)
-Chicken,complete,52,2026/10,€/100 kg carcass weight,OEV,Eggs and poultry,
-Clementines,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/10 ... 2026/10)
-Courgettes,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Cucumbers,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Durum Wheat,gaps,52,2026/10,€/t,CER,Cereals,"no EU value for 2026/09, 2026/10"
-Edam,complete,52,2026/10,€/100 kg,LAI,Dairy,
+Chicken,complete,52,2026/11,€/100 kg carcass weight,OEV,Eggs and poultry,
+Clementines,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/11 ... 2026/11)
+Courgettes,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Cucumbers,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Durum Wheat,gaps,52,2026/11,€/t,CER,Cereals,"no EU value for 2026/09, 2026/10, 2026/11"
+Edam,complete,52,2026/11,€/100 kg,LAI,Dairy,
 Eggplants,gaps,52,2024/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2023/06 ... 2024/11)
-Eggs,complete,52,2026/10,€/100 kg shell,OEV,Eggs and poultry,
-Emmental,complete,52,2026/10,€/100 kg,LAI,Dairy,
-Extra Virgin Olive Oil,complete,52,2026/10,€/100 kg,HUI,Olive Oil,
-Feed Barley,complete,52,2026/10,€/t,CER,Cereals,
-Feed Maize,complete,52,2026/10,€/t,CER,Cereals,
-Feed Oats,complete,52,2026/10,€/t,CER,Cereals,
-Feed Rye,complete,52,2026/10,€/t,CER,Cereals,
-Feed Wheat,complete,52,2026/10,€/t,CER,Cereals,
-Garlic,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Gouda,complete,52,2026/10,€/100 kg,LAI,Dairy,
+Eggs,complete,52,2026/11,€/100 kg shell,OEV,Eggs and poultry,
+Emmental,complete,52,2026/11,€/100 kg,LAI,Dairy,
+Extra Virgin Olive Oil,complete,52,2026/11,€/100 kg,HUI,Olive Oil,
+Feed Barley,complete,52,2026/11,€/t,CER,Cereals,
+Feed Maize,complete,52,2026/11,€/t,CER,Cereals,
+Feed Oats,complete,52,2026/11,€/t,CER,Cereals,
+Feed Rye,complete,52,2026/11,€/t,CER,Cereals,
+Feed Wheat,complete,52,2026/11,€/t,CER,Cereals,
+Garlic,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Gouda,complete,52,2026/11,€/100 kg,LAI,Dairy,
 Grapes,gaps,52,2023/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2020/09 ... 2023/10)
-Heifers,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
-Kiwis,gaps,52,2026/09,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/06 ... 2026/09)
-Lamb Heavy,gaps,52,2026/10,€/100 kg carcass weight,OVI,Sheep & goat meat,"no EU value for 2026/04, 2026/05"
-Lamb Light,gaps,52,2026/10,€/100 kg carcass weight,OVI,Sheep & goat meat,"no EU value for 2025/11, 2025/12, 2026/04, 2026/05"
-Lampante Olive Oil,complete,52,2026/10,€/100 Kg,HUI,Olive Oil,
-Leeks,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Lemons,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Lettuces,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Male Bovines,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
-Malting Barley,complete,52,2026/10,€/t,CER,Cereals,
-Mandarins,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/06 ... 2026/10)
+Heifers,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
+Kiwis,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/07 ... 2026/11)
+Lamb Heavy,gaps,52,2026/11,€/100 kg carcass weight,OVI,Sheep & goat meat,"no EU value for 2026/04, 2026/05"
+Lamb Light,gaps,52,2026/11,€/100 kg carcass weight,OVI,Sheep & goat meat,"no EU value for 2025/11, 2025/12, 2026/04, 2026/05"
+Lampante Olive Oil,complete,52,2026/11,€/100 Kg,HUI,Olive Oil,
+Leeks,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Lemons,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Lettuces,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Male Bovines,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
+Malting Barley,complete,52,2026/11,€/t,CER,Cereals,
+Mandarins,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/09 ... 2026/11)
 Melons,gaps,52,2024/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2021/06 ... 2024/10)
-Milling Oats,complete,52,2026/10,€/t,CER,Cereals,
-Mushrooms,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Nectarines,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/05 ... 2026/10)
-Onions,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Oranges,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/02 ... 2026/10)
-Peaches,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/06 ... 2026/10)
-Pears,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Peppers,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Piglets,complete,52,2026/10,€/100 kg carcass weight,POR,Pigmeat,
-Pigmeat Class E,complete,52,2026/10,€/100 kg carcass weight,POR,Pigmeat,
-Pigmeat Class R,complete,52,2026/10,€/100 kg carcass weight,POR,Pigmeat,
-Pigmeat Class S,complete,52,2026/10,€/100 kg carcass weight,POR,Pigmeat,
-Plums,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/09 ... 2026/10)
-Raw Milk,complete,52,2026/10,€/100 kg,LAI,Dairy,
-Satsumas,gaps,52,2025/12,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2023/09 ... 2025/12)
-SMP,complete,52,2026/10,€/100 kg,LAI,Dairy,
-Steers,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
-Strawberries,gaps,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,no EU value for 2026/01
-Tomatoes - Cherry/Special,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Tomatoes Round,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Tomatoes Trusses,complete,52,2026/10,€/100 kg net weight,FRL,Fruit and vegetables,
-Virgin Olive Oil,complete,52,2026/10,€/100 Kg,HUI,Olive Oil,
+Milling Oats,complete,52,2026/11,€/t,CER,Cereals,
+Mushrooms,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Nectarines,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/06 ... 2026/11)
+Onions,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Oranges,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/10 ... 2026/11)
+Peaches,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2025/07 ... 2026/11)
+Pears,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Peppers,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Piglets,complete,52,2026/11,€/100 kg carcass weight,POR,Pigmeat,
+Pigmeat Class E,complete,52,2026/11,€/100 kg carcass weight,POR,Pigmeat,
+Pigmeat Class R,complete,52,2026/11,€/100 kg carcass weight,POR,Pigmeat,
+Pigmeat Class S,complete,52,2026/11,€/100 kg carcass weight,POR,Pigmeat,
+Plums,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2024/10 ... 2026/11)
+Raw Milk,gaps,52,2026/11,€/100 kg,LAI,Dairy,no EU value for 2026/11
+Satsumas,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2023/10 ... 2026/11)
+SMP,complete,52,2026/11,€/100 kg,LAI,Dairy,
+Steers,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
+Strawberries,gaps,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,no EU value for 2026/01
+Tomatoes - Cherry/Special,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Tomatoes Round,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Tomatoes Trusses,complete,52,2026/11,€/100 kg net weight,FRL,Fruit and vegetables,
+Virgin Olive Oil,complete,52,2026/11,€/100 Kg,HUI,Olive Oil,
 Watermelons,gaps,52,2024/10,€/100 kg net weight,FRL,Fruit and vegetables,months not consecutive (2021/10 ... 2024/10)
-Whey Powder,complete,52,2026/10,€/100 kg,LAI,Dairy,
+Whey Powder,complete,52,2026/11,€/100 kg,LAI,Dairy,
 White Sugar,complete,52,2026/08,€/t,SUC,Sugar,
-WMP,complete,52,2026/10,€/100 kg,LAI,Dairy,
-Young Bovines,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
-Young Bulls,complete,52,2026/10,€/100 kg carcass weight,BOV,Beef,
+WMP,complete,52,2026/11,€/100 kg,LAI,Dairy,
+Young Bovines,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
+Young Bulls,complete,52,2026/11,€/100 kg carcass weight,BOV,Beef,
