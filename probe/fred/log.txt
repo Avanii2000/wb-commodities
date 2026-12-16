@@ -1,16 +1,16 @@
 mode: buckets | table rows read: 2807 | series rows: 2778 | lowest-level series: 1507
-newest month with prices: Oct 2026 (903 lowest-level series have it)
+newest month with prices: Nov 2026 (899 lowest-level series have it)
 requests made: 401 | values whose month label did not match the month asked for (ignored): 0
-usable series: 910 | unusable: 577 | excluded as animal feed: 20 | released: 13 Nov 2026 | asOf: Oct 2026
-   unusable (no prices in the last N months): 510
-   unusable (stale: latest price: May N): 17
-   unusable (stale: latest price: Jun N): 8
+usable series: 915 | unusable: 572 | excluded as animal feed: 20 | released: 15 Dec 2026 | asOf: Nov 2026
+   unusable (no prices in the last N months): 511
+   unusable (stale: latest price: May N): 15
    unusable (only N of N earlier months priced): 8
-   unusable (stale: latest price: Jul N): 7
+   unusable (stale: latest price: Aug N): 7
    unusable (stale: latest price: Dec N): 7
    unusable (stale: latest price: Apr N): 5
-   unusable (stale: latest price: Aug N): 3
+   unusable (stale: latest price: Jun N): 4
    unusable (stale: latest price: Oct N): 3
+   unusable (stale: latest price: Jul N): 3
    unusable (stale: latest price: Feb N): 3
    unusable (stale: latest price: Nov N): 2
    unusable (stale: latest price: Mar N): 2
@@ -19,27 +19,27 @@ per bucket (lowest-level series / usable):
    Agricultural Machinery and Equipment              9 /    8
    Chemicals and allied products                   130 /   94
    Construction Machinery and Equipment             12 /   10
-   Electrical Machinery and Equipment               66 /   37
+   Electrical Machinery and Equipment               66 /   38
    Electronic Computers and Computer Equipment       8 /    6
-   Farm Products                                    93 /   74
+   Farm Products                                    93 /   75
    Fuels and related products and power             37 /   30
-   Furniture and Household Durables                 70 /   32
-   General Purpose Machinery and Equipment          84 /   54
+   Furniture and Household Durables                 70 /   33
+   General Purpose Machinery and Equipment          84 /   53
    Goods                                             3 /    3
    Hides, skins, leather, and related products      11 /    0
-   Lumber and Wood Products                         50 /   39
+   Lumber and Wood Products                         50 /   38
    Machinery and Equipment                           1 /    1
-   Metal and Metal Products                        197 /   99
+   Metal and Metal Products                        197 /   98
    Metalworking Machinery and Equipment             35 /   23
    Miscellaneous Instruments                        14 /   10
    Miscellaneous Machinery                          22 /    7
    Miscellaneous Products                           72 /   27
    Nonmetallic Mineral Products                     67 /   52
    Processed foods and feeds                       184 /  135
-   Pulp, Paper, and Allied Products                100 /   46
-   Rubber and plastic products                      49 /   39
+   Pulp, Paper, and Allied Products                100 /   48
+   Rubber and plastic products                      49 /   40
    Special Industry Machinery and Equipment         28 /   12
-   Textile products and apparel                     95 /   29
-   Transportation Equipment                         70 /   43
-check, Grapefruits WPU01110101: [625.159, 625.159, 598.746, 588.366, 588.366, None]
+   Textile products and apparel                     95 /   30
+   Transportation Equipment                         70 /   44
+check, Grapefruits WPU01110101: [625.159, 598.746, 588.366, 588.366, 773.212, 679.82]
 wrote price_raw_us.json
