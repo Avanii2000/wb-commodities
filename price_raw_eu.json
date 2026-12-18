@@ -1,6 +1,6 @@
 {
  "source": "EU Agri-food data portal, Monthly market prices (EU column)",
- "released": "16 Dec 2026",
+ "released": "17 Dec 2026",
  "asOf": "Nov 2026",
  "series": {
   "cows": {
@@ -36,7 +36,7 @@
     543.0,
     545.0,
     538.0,
-    515.0
+    514.0
    ],
    "asOf": "Nov 2026"
   },
@@ -1553,7 +1553,7 @@
     631.0,
     632.0,
     644.0,
-    638.0
+    639.0
    ],
    "asOf": "Nov 2026"
   },
