@@ -1,6 +1,6 @@
 {
  "source": "EU Agri-food data portal, Monthly market prices (EU column)",
- "released": "24 Dec 2026",
+ "released": "25 Dec 2026",
  "asOf": "Nov 2026",
  "series": {
   "cows": {
@@ -2081,7 +2081,6 @@
    "sector": "LAI",
    "category": "Dairy",
    "months": [
-    "2025M10",
     "2025M11",
     "2025M12",
     "2026M01",
@@ -2093,10 +2092,10 @@
     "2026M07",
     "2026M08",
     "2026M09",
-    "2026M10"
+    "2026M10",
+    "2026M11"
    ],
    "v": [
-    52.0,
     50.0,
     48.0,
     45.0,
@@ -2108,9 +2107,10 @@
     42.0,
     43.0,
     45.0,
-    46.0
+    46.0,
+    47.0
    ],
-   "asOf": "Oct 2026"
+   "asOf": "Nov 2026"
   },
   "smp": {
    "name": "SMP",
